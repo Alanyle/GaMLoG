@@ -1,0 +1,14 @@
+{
+  "name": "playlog",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PLAYLOG — игровая библиотека, трекер времени и социальная лента. Без внешних зависимостей.",
+  "type": "module",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server/index.js",
+    "agent": "node agent/agent.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}
